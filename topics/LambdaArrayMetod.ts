@@ -3,6 +3,7 @@ function greet(name: string): string {
 }
 console.log(greet('Alice')); // Hello, Alice
 
+///
 const greetArrayM = (name: string): string => {
   return 'Hello, ' + name;
 };

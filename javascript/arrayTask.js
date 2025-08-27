@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 console.log('Code war https://www.codewars.com/kata/5f70c883e10f9e0001c89673/javascript ');
 // function changeBox(direction: 'L' | 'R', arr: number[]): number[] {
 //   console.log('It is old array ' + arr);

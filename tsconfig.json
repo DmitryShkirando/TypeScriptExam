@@ -6,6 +6,10 @@
     "sourceMap": true,
     "noEmitOnError": true,
     "alwaysStrict": true,
-    "allowUnreachableCode": false
+    "allowUnreachableCode": false,
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "esModuleInterop": true,
+    "strict": true
     }
 }
